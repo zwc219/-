@@ -1,0 +1,6 @@
+demucs
+noisereduce
+pydub
+soundfile
+numpy
+scipy
